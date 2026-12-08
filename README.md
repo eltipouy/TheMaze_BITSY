@@ -28,7 +28,7 @@ En este repositorio encontrarás los archivos del proyecto desarrollado en Bitsy
 
 Si deseas jugar el laberinto directamente desde el navegador, puedes acceder a su página en itch.io.
 
-Descarga el juego en itch.io https://sebasferreira.itch.io/rpgmaker
+Descarga el juego en https://sebasferreira.itch.io/mazebitsy
 
 ## 🎓 Uso educativo
 
