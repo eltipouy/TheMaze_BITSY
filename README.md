@@ -38,4 +38,6 @@ Puedes utilizarlo como referencia para estudiar los fundamentos del diseño de n
 
 ## 👨‍🏫 Autor
 
+**[Sebastian Ferreira Martinez](https://linktr.ee/SEBASFERREIRA)**
+
 Proyecto desarrollado como material de apoyo educativo para la carrera de **Ingeniería en Videojuegos**.
